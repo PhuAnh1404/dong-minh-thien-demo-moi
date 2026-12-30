@@ -1,5 +1,7 @@
 # Bản demo Đổng Minh Thiện English
 
+Xem trang: https://phuanh1404.github.io/dong-minh-thien-demo-moi/
+
 Trang web riêng, làm lại từ trang chủ của [trang chính thức](https://phuanh1404.github.io/dong-minh-thien-english/). Menu và các nút đăng ký mở sang trang chính thức.
 
 - `index.html`: nội dung trang
