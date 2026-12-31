@@ -30,11 +30,6 @@ h1,h2,h3,.stat-value{letter-spacing:0;word-spacing:0;font-weight:600}
 .photo-panel{display:flex;flex-direction:column;min-height:0}
 .shot{position:relative;flex:1;min-height:480px;overflow:hidden}
 .shot .circle{top:16%}.shot .person{height:92%}
-.who{background:var(--dark);color:#fff;padding:24px 32px;display:grid;grid-template-columns:auto 1fr;gap:16px 40px;position:relative}
-.who h2{font-size:20px;line-height:28px;text-wrap:initial}
-.who h2 span{display:block;font:400 14px/20px var(--body);color:#CFE7E4}
-.who ul{list-style:none;margin:0;padding:0;font-size:14px;line-height:20px;color:#CFE7E4;display:grid;gap:8px}
-.who strong{color:#fff;font-weight:600}
 .video-intro{padding:80px 0;border-color:var(--hair)}
 .video-intro-text{gap:24px}.video-intro-lead{line-height:28px}
 .page-title{font-weight:600;letter-spacing:-.01em;line-height:1.2}
@@ -51,12 +46,10 @@ h1,h2,h3,.stat-value{letter-spacing:0;word-spacing:0;font-weight:600}
 .hero-text{padding:32px 24px}.brand img,.footer-logo{margin-left:-6px}
 .path ul{grid-template-columns:minmax(0,1fr)}
 .path a{display:grid;grid-template-columns:32px 1fr;align-items:center;padding:8px 16px;min-height:48px}
-.who{padding:24px;grid-template-columns:1fr}
 .shot{min-height:400px}
 .container{width:calc(100% - 48px)}
 .yt-play,.yt-facade:hover .yt-play{width:48px;height:48px;bottom:6%}.yt-play::after{left:19px;top:15px;border-left-width:14px;border-top-width:9px;border-bottom-width:9px}
 }
-@media(min-width:1181px) and (max-width:1320px){.container.header-row{width:calc(100% - 64px);gap:12px}.main-nav a{padding:10px 7px}}
 
 /* Phông: dùng đúng hai phông của trang gốc, tải từ chính bộ file của trang */
 h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
@@ -64,21 +57,15 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .page-title{letter-spacing:-.02em}
 .stat-value{letter-spacing:-.01em}
 .hero-sub{font-weight:500;color:var(--ink)}
-.stat-label,.who h2 span,.who ul{font-size:15px;line-height:22px}
+.stat-label{font-size:15px;line-height:22px}
 .path p{font-weight:600}
 .path b{font-weight:700}
 .path span{font-size:15px;line-height:20px;font-weight:500}
 .video-intro-lead{font-size:18px;line-height:30px}
 
 /* Bản gọn */
-.who{grid-template-columns:1fr auto;gap:16px 32px;align-items:center}
-.who ul{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;grid-row:2}
-.who li{border:1px solid #ffffff40;border-radius:8px;padding:6px 12px;color:#fff}
-.who a{color:#fff;font-size:15px;line-height:44px}
 .ticks{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:500}
 .ticks li{padding-left:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B5450' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") 0 2px/20px no-repeat}
-@media(min-width:1181px){.main-nav,.main-nav .nav-cta{font-size:15px}.main-nav a{padding:10px 14px}}
-@media(max-width:520px){.who{grid-template-columns:1fr;gap:12px}.who a{grid-row:3}}
 
 /* Trang BEACH */
 .courses{padding:64px 0 80px}
@@ -115,13 +102,26 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .menu-toggle::after{content:"Menu"}
 .menu-toggle svg{margin:0}
 .hero-text{padding-left:max(32px,calc((100vw - 1440px)/2))}
-/* Menu đầy đủ hiện từ 901px, chỉ thu thành nút trên máy tính bảng dọc và điện thoại */
-@media(min-width:901px){
-.menu-toggle{display:none}
-.main-nav{display:flex;position:static;flex-direction:row;align-items:center;padding:0;border:0;box-shadow:none;background:none}
-.main-nav .nav-cta{margin:0 0 0 6px}
-}
-@media(min-width:901px) and (max-width:1180px){.main-nav a{padding:10px 9px}.main-nav .nav-cta{padding:0 14px}.hero-text{padding-right:32px}.stats{gap:16px}}
+/* Menu ba gạch trên mọi cỡ màn hình */
+.menu-toggle{display:flex}
+.menu-toggle:hover{background:var(--mint)}
+.menu-toggle .x,.menu-toggle[aria-expanded=true] .bars{display:none}.menu-toggle[aria-expanded=true] .x{display:inline}
+.header-row{position:relative}
+.main-nav,.main-nav .nav-cta{font-size:16px}
+.main-nav{display:none;position:absolute;left:auto;right:0;top:calc(100% + 8px);width:min(320px,100%);flex-direction:column;align-items:stretch;gap:4px;padding:12px;background:#fff;border:1px solid var(--hair);border-radius:16px;box-shadow:0 16px 40px #0f363329}
+.main-nav.open{display:flex}
+.main-nav a{padding:10px 14px;min-height:48px}
+.main-nav a:hover{background:var(--bg)}
+.main-nav .nav-cta,.main-nav a.nav-cta:hover{margin:8px 0 0;justify-content:center}
+.main-nav a.nav-cta,.main-nav a.nav-cta:hover{background:var(--dark);color:#fff;box-shadow:none}
+/* 5 nhãn quanh ảnh thầy, như trang gốc */
+.shot .badge{background:var(--dark);border-radius:14px}
+.shot .badge strong{font-weight:700}
+.shot .badge.bl{bottom:12%}.shot .badge.br{bottom:5%}
+@media(min-width:901px) and (max-width:1180px){.hero-text{padding-right:32px}.stats{gap:16px}}
+@media(max-width:1180px){.shot .badge{padding:8px 12px;max-width:172px}.shot .badge strong{font-size:14px}.shot .badge span{font-size:13px}.shot .person{height:84%}.shot .badge.tr{top:42%}.shot .badge.tl,.shot .badge.ml,.shot .badge.bl{left:16px}.shot .badge.tr,.shot .badge.br{right:16px}.shot .badge.tl{top:20px;max-width:none}}
+@media(max-width:900px){.shot{min-height:560px}.shot .person{height:82%}.shot .badge{max-width:200px}}
+@media(max-width:520px){.shot .badge,.shot .badge.ml{display:flex;max-width:150px}.shot .badge.tl{max-width:none}.shot .badge.tr{top:43%}.shot .badge.ml{top:50%}}
 /* Màn hình thấp (laptop): phần đầu nằm trọn trong một màn hình */
 @media(min-width:901px) and (max-height:800px){
 .header-row{min-height:64px}.screen{min-height:calc(100vh - 65px)}
@@ -134,7 +134,7 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .path{padding-top:clamp(10px,2vh,16px)}.path p{margin-bottom:8px;font-size:15px;line-height:20px}
 .path a{padding:8px 10px}.path b{font-size:20px;line-height:24px}.path span{font-size:14px;line-height:18px}
 .photo-panel,.shot{min-height:0}
-.who{padding:14px 24px;gap:8px 24px}.who li{padding:4px 10px;font-size:14px}.who a{line-height:32px}
+.shot .badge{padding:8px 14px}.shot .badge.tl{top:24px}
 .video-intro{padding:56px 0}
 }
 @media(min-width:1181px) and (max-height:800px){.path a{display:flex;align-items:center;gap:10px}}
@@ -144,5 +144,4 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .hero-text{padding-left:calc((100vw - 1640px)/2);gap:28px}
 .hero h1{font-size:88px}.hero-sub{font-size:22px;line-height:32px}
 .stat-value{font-size:38px;line-height:46px}.stat-label,.path span{font-size:16px;line-height:22px}
-.main-nav,.main-nav .nav-cta{font-size:16px}
 }
