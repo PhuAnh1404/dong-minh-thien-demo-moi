@@ -242,8 +242,8 @@ h1,h2,h3,.page-title,.hero h1,.badge strong,.site-footer strong{word-spacing:-.0
 .btn-light{background:#fff;color:var(--ink)}.btn-light:hover{background:var(--bg-2);color:var(--ink)}
 /* Form */
 .signup .container{max-width:860px}
-.signup-box{border-radius:16px;background:#fff;padding:32px;min-height:480px}.signup-box iframe{border:0;display:block}
-.signup-help{font-size:15px;line-height:24px;color:var(--muted)}
+.signup-box{border-radius:16px;background:#fff;padding:32px;min-height:320px}.signup-box iframe{border:0;display:block}
+.signup-help{margin:16px 0 0;font-size:15px;line-height:24px;color:var(--muted)}
 /* Video là nút bấm */
 button.yt-facade{border:0;padding:0;background:none;cursor:pointer;display:block;width:100%}
 @media(min-width:901px) and (max-height:800px){.inner{padding:36px 0 56px}.page-head{margin-bottom:20px}.inner .stats{padding:16px 0;margin-bottom:28px}.grads{gap:12px}.grads li{padding:14px 18px}.grad-score{margin-bottom:6px;font-size:28px;line-height:36px}.why-scl{gap:18px}.facts th,.facts td{padding-top:9px;padding-bottom:9px}}
