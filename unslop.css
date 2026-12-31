@@ -107,8 +107,9 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .menu-toggle:hover{background:var(--mint)}
 .menu-toggle .x,.menu-toggle[aria-expanded=true] .bars{display:none}.menu-toggle[aria-expanded=true] .x{display:inline}
 .header-row{position:relative}
+.header-row .brand img{margin:0 -6px 0 0}
 .main-nav,.main-nav .nav-cta{font-size:16px}
-.main-nav{display:none;position:absolute;left:auto;right:0;top:calc(100% + 8px);width:min(320px,100%);flex-direction:column;align-items:stretch;gap:4px;padding:12px;background:#fff;border:1px solid var(--hair);border-radius:16px;box-shadow:0 16px 40px #0f363329}
+.main-nav{display:none;position:absolute;left:0;right:auto;top:calc(100% + 8px);width:min(320px,100%);flex-direction:column;align-items:stretch;gap:4px;padding:12px;background:#fff;border:1px solid var(--hair);border-radius:16px;box-shadow:0 16px 40px #0f363329}
 .main-nav.open{display:flex}
 .main-nav a{padding:10px 14px;min-height:48px}
 .main-nav a:hover{background:var(--bg)}
@@ -145,3 +146,4 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .hero h1{font-size:88px}.hero-sub{font-size:22px;line-height:32px}
 .stat-value{font-size:38px;line-height:46px}.stat-label,.path span{font-size:16px;line-height:22px}
 }
+@media(max-width:400px){.header-row .brand img{height:22px}.header-row{gap:12px}}
