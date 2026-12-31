@@ -147,3 +147,32 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 .stat-value{font-size:38px;line-height:46px}.stat-label,.path span{font-size:16px;line-height:22px}
 }
 @media(max-width:400px){.header-row .brand img{height:22px}.header-row{gap:12px}}
+
+/* Chữ: một thang cỡ chung, khoảng cách từ gọn, ngắt dòng cân */
+h1,h2,h3,.page-title,.hero h1,.badge strong,.site-footer strong{word-spacing:-.03em}
+.hero h1{letter-spacing:-.03em;line-height:1.12}
+.hero h1 mark{padding:0 .06em 0 0;margin-left:0}
+.page-title{font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1.25}
+.hero-sub,.video-intro-lead{font-size:18px;line-height:28px;font-weight:400;color:var(--muted);text-wrap:pretty}
+.stat-label,.path span,.shot .badge span,.course-who{text-wrap:balance}
+.stat-label{font-size:15px;line-height:21px}
+.path p{font-size:16px;line-height:24px;font-weight:600}
+.path span{font-size:15px;line-height:20px;font-weight:500}
+.btn,.main-nav,.main-nav .nav-cta,.menu-toggle{font-size:16px;font-weight:600}
+.ticks li{font-weight:400;line-height:26px}
+.ticks li{background-position:0 3px}
+.shot .badge strong{font-size:16px;line-height:22px}
+.shot .badge span{font-size:14px;line-height:19px}
+.course-title>span{margin-top:2px}
+.course-cols ul{line-height:26px}
+.site-footer{font-size:15px;line-height:24px}
+.site-footer strong{font-size:16px}
+.site-footer b{font-weight:600}
+.site-footer a{text-decoration:none}.site-footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.site-footer .socials a,.copyright,.note{font-size:14px}
+@media(min-width:901px) and (max-height:800px){.path p{margin-bottom:8px}}
+@media(min-width:901px) and (max-height:620px),(min-width:901px) and (max-width:1180px) and (max-height:700px){.stat-label,.path span{font-size:14px;line-height:18px}}
+@media(max-width:1180px){.shot .badge strong{font-size:15px;line-height:20px}.shot .badge span{font-size:13px;line-height:17px}}
+@media(min-width:1800px) and (min-height:860px){.page-title{font-size:48px}.hero-sub,.video-intro-lead{font-size:20px;line-height:32px}.stat-label,.path span{font-size:16px;line-height:22px}}
+@media(max-width:520px){.hero-sub,.video-intro-lead{font-size:17px;line-height:26px}}
+@media(max-width:400px){.page-title{font-size:26px}}
