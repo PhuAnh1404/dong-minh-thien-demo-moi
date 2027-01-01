@@ -233,7 +233,7 @@ button.yt-facade{border:0;padding:0;background:none;cursor:pointer;display:block
 .main-nav a.active,.main-nav a.active:hover{background:var(--bg-2);color:var(--dark)}
 
 /* ===== 5 lộ trình BEACH: bộ thẻ màu xếp lớp ===== */
-.b-B{--c:var(--cB);--ink2:#8C4A3E}.b-E{--c:var(--cE);--ink2:#7A5B12}.b-A{--c:var(--cA);--ink2:#3F6B38}.b-C{--c:var(--cC);--ink2:#2C6280}.b-H{--c:var(--cH);--ink2:#634889}
+.b-B{--c:var(--cB);--ink2:#8C4A3C}.b-E{--c:var(--cE);--ink2:#7A5512}.b-A{--c:var(--cA);--ink2:#3F6B35}.b-C{--c:var(--cC);--ink2:#2A5F85}.b-H{--c:var(--cH);--ink2:#684A8C}
 .deck{display:flex;min-height:480px}
 .lane{position:relative;display:flex;flex-direction:column;flex:0 0 148px;min-width:0;background:var(--c);border-radius:24px;overflow:hidden;box-shadow:-10px 0 28px #0f36332e;scroll-margin-top:90px;transition:flex-grow .4s cubic-bezier(.2,.7,.2,1)}
 .lane+.lane{margin-left:-24px}
@@ -312,3 +312,5 @@ button.yt-facade{border:0;padding:0;background:none;cursor:pointer;display:block
 @media(prefers-reduced-motion:reduce){.band::before,.band::after{animation:none}}
 .band .video-intro-lead{text-wrap:balance}.lane-cards li,.why-scl p{text-wrap:pretty}
 @media(max-width:520px){.reach dd{font-size:16px;line-height:26px}}
+/* Nút tư vấn: tông đậm của chính màu thẻ */
+.lane-body .btn,.lane-body .btn:hover{background:var(--ink2);color:#fff;box-shadow:0 8px 20px #0f363333}.lane-body .btn:hover{filter:brightness(.88)}
