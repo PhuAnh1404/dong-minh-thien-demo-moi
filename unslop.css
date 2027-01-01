@@ -1,6 +1,6 @@
 
 /* ===== Unslop: lớp chỉnh trên bản sao (skill của Damir Sokolovsky, CC BY 4.0) ===== */
-:root{--mark:linear-gradient(transparent 58%,#A6D0CF 58%,#A6D0CF 92%,transparent 92%);--hair:#1F45421f}
+:root{--hair:#1F45421f}
 h1,h2,h3,.stat-value{letter-spacing:0;word-spacing:0;font-weight:600}
 .btn{border-radius:10px;min-height:48px;padding:0 20px;font-weight:600;transition:background-color .16s,transform .16s}
 .btn:hover{transform:none}.btn:active{transform:scale(.98)}
@@ -9,12 +9,11 @@ h1,h2,h3,.stat-value{letter-spacing:0;word-spacing:0;font-weight:600}
 .brand img{margin-left:-6px}
 .main-nav a,.main-nav a.active{border-radius:8px}
 .main-nav a.active{background:none;color:var(--ink)}
-.main-nav a.active span{background:var(--mark);padding:0 2px}
 .main-nav a.nav-cta,.main-nav a.nav-cta:hover{background:none;box-shadow:inset 0 0 0 1px #1F454266;border-radius:10px;font-weight:600}
 .main-nav a.nav-cta:hover,.menu-toggle{background:var(--bg-2)}
 .hero-text{padding:48px 48px 48px max(32px,calc((100vw - 1440px)/2 + 32px));gap:24px}
 .hero h1{font-weight:600;font-size:clamp(40px,5.4vw,72px);line-height:1.12;letter-spacing:-.02em}
-.hero h1 mark{background:var(--mark);color:inherit;border-radius:0;padding:0 .06em;margin-left:-.06em}
+.hero h1 mark{background:none;color:#24786F;border-radius:0;padding:0}
 .hero-sub{font-size:20px;line-height:28px;font-weight:400;color:var(--muted);margin-top:-8px}
 .stats{gap:24px;padding-top:24px;margin-top:8px;border-color:var(--hair)}
 .stat-value{font-size:32px;line-height:40px;font-variant-numeric:tabular-nums}
@@ -151,7 +150,6 @@ h1,h2,h3,.stat-value,.page-title,.hero h1,.site-footer strong{font-weight:700}
 /* Chữ: một thang cỡ chung, khoảng cách từ gọn, ngắt dòng cân */
 h1,h2,h3,.page-title,.hero h1,.badge strong,.site-footer strong{word-spacing:-.03em}
 .hero h1{letter-spacing:-.03em;line-height:1.12}
-.hero h1 mark{padding:0 .06em 0 0;margin-left:0}
 .page-title{font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1.25}
 .hero-sub,.video-intro-lead{font-size:18px;line-height:28px;font-weight:400;color:var(--muted);text-wrap:pretty}
 .stat-label,.path span,.shot .badge span,.course-who{text-wrap:balance}
@@ -255,4 +253,3 @@ button.yt-facade{border:0;padding:0;background:none;cursor:pointer;display:block
 
 /* Mục đang xem trong menu: nền nhạt trọn ô, không gạch ngang chữ */
 .main-nav a.active,.main-nav a.active:hover{background:var(--bg-2);color:var(--dark)}
-.main-nav a.active span{background:none;padding:0}
