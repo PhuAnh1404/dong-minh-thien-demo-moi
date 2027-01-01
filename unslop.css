@@ -252,3 +252,7 @@ button.yt-facade{border:0;padding:0;background:none;cursor:pointer;display:block
 @media(max-width:900px){.inner{padding:40px 0 56px}.page-head{display:block}.page-head .btn{margin-top:20px}.why,.reach,.posts,.posts.two{grid-template-columns:minmax(0,1fr)}.grads{grid-template-columns:repeat(2,minmax(0,1fr))}.next{display:block}.next .btn{margin-top:16px}.reach{gap:32px}}
 @media(max-width:520px){.grads{gap:10px}.grads li{padding:16px}.stats.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats.three .stat-value{font-size:24px;line-height:32px}.stats.three .stat-label{font-size:14px;line-height:19px}.reach dl>div{grid-template-columns:1fr;gap:4px;padding:16px 0}.reach-cta{padding:0 24px}.signup-box{padding:16px}.empty{padding:24px}.prose{font-size:17px;line-height:28px}.facts th{padding-right:8px}}
 .yt-facade:focus-visible .yt-play{transform:translate(-50%,-50%)}
+
+/* Mục đang xem trong menu: nền nhạt trọn ô, không gạch ngang chữ */
+.main-nav a.active,.main-nav a.active:hover{background:var(--bg-2);color:var(--dark)}
+.main-nav a.active span{background:none;padding:0}
